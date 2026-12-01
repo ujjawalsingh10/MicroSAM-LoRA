@@ -51,7 +51,7 @@ Anything model), with an interactive web demo.
 
 | 1. Click two corners → box preview | 2. Segment → red contour |
 |---|---|
-| ![Bounding box preview in the demo](docs/images/demo_box_preview.png) | ![Segmentation result in the demo](docs/images/demo_result.png) |
+| ![Bounding box preview in the demo](docs/images/demo_box_preview.PNG) | ![Segmentation result in the demo](docs/images/demo_result.PNG) |
 
 **How to use it**
 
